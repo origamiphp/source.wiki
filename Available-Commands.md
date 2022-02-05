@@ -6,6 +6,10 @@ Copies the PhpStorm configuration associated with the current environment.
 Shows real-time usage statistics of the running environment.
 ***
 
+### `origami database:details`
+Shows the database details of the running environment.
+***
+
 ### `origami database:dump`
 Generates a database dump of the running environment.
 ***
