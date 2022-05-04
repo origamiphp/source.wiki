@@ -10,7 +10,7 @@ You can install `origami` with Composer like any PHP dependency.
 composer global require ajardin/origami
 ```
 
-Make sure your global vendor binaries directory is in your `$PATH` environment variable. You can configure it with the following command.
+Make sure your global vendor binaries directory is in your `$PATH` environment variable.
 ```
 export PATH="$(composer global config bin-dir --absolute --quiet):$PATH"
 ```
