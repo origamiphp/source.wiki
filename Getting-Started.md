@@ -20,8 +20,9 @@ Once you have installed the binary, you can check the status of the application 
 origami --verbose
 ```
 
-* [Docker][docker-engine] and [Docker Compose][docker-compose].
-* [Mutagen][mutagen] to improve performance because Docker can be [painfully slow on macOS][issue] with some projects.
+* ~[Docker][docker-engine] and [Docker Compose][docker-compose].~
+* ~[Mutagen][mutagen] to improve performance because Docker can be [painfully slow on macOS][issue] with some projects.~
+* [OrbStack](https://orbstack.dev/) to install Docker and Docker Compose with some performance tweaks.
 * [mkcert][mkcert] (optional) to make locally trusted development certificates because the HTTPS has become the norm.
 
 **Last but not least, this package currently only supports macOS**.
